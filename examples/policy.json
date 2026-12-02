@@ -1,0 +1,5 @@
+{
+  "minimum": {"answer_f1": 0.9, "citation_support": 0.9},
+  "maximum": {"p95_latency_ms": 100, "total_cost_usd": 0.01},
+  "maximum_drop": {"answer_f1": 0.05}
+}

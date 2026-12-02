@@ -1,0 +1,2 @@
+{"id":"plans","answer":"three","citations":["pricing"],"latency_ms":35,"cost_usd":0.001}
+{"id":"window","answer":"90 days","citations":["missing"],"latency_ms":55,"cost_usd":0.001}
